@@ -2,7 +2,7 @@ The Testrail API provides a lot of options for automating reporting. Below is an
 
 # Overview
 - **NOTE:** There are 2 main reasons for the workflow strategy used here:
-  - Some Testrail requests have required data, such as ID numbers so the request knows where its going. For example, you need to know the Testrun ID so you can send a GET request to find the ID #s of the testcase instances and map them to their titles, so that any code can know where to send results.
+    - Some Testrail requests have required data, such as ID numbers so the request knows where its going. For example, you need to know the Testrun ID so you can send a GET request to find the ID #s of the testcase instances and map them to their titles, so that any code can know where to send results.
   - Our work greatly benefits from organizing our test results, this is especially true when automating result reporting due to the sheer quantity of reporting that is possible. 
     - Testrail provides an almost endless variety of ways to organize result reporting. There are many other strategies that could be used here!
 
